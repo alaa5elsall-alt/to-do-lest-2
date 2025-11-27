@@ -1,0 +1,175 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #ffe6f2;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ====== الحاوية الأساسية ====== */
+.container {
+  background-color: #fff;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== الهيدر ====== */
+.top {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.top h1 {
+  color: #c71585;
+  font-size: 2em;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 0.95em;
+}
+
+/* ====== منطقة الإدخال ====== */
+.controls {
+  margin-bottom: 15px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ffc0cb;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1em;
+}
+
+.input-row button {
+  background-color: #c71585;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-row button:hover {
+  background-color: #ff66b2;
+}
+
+/* ====== البحث والفلاتر ====== */
+.extras {
+  margin-top: 15px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #ffd1dc;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.filterBtn {
+  flex: 1;
+  margin: 0 3px;
+  padding: 8px;
+  border: 1px solid #ffc0cb;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filterBtn.active,
+.filterBtn:hover {
+  background-color: #ffb6c1;
+  color: white;
+}
+
+/* ====== زرار المسح ====== */
+.clear {
+  display: block;
+  width: 100%;
+  background-color: #ff4d94;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear:hover {
+  background-color: #e60073;
+}
+
+/* ====== قائمة المهام ====== */
+.list-area {
+  margin-top: 20px;
+}
+
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  background-color: #fff0f5;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ffcce0;
+  transition: 0.3s;
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color: #888;
+  background-color: #f2f2f2;
+}
+
+#emptyMsg {
+  text-align: center;
+  color: #999;
+  margin-top: 10px;
+}
+
+/* ====== الفوتر ====== */
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.signature strong {
+  color: #c71585;
+}
